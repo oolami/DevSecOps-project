@@ -1,4 +1,9 @@
-Ryan, I came across the Rotate Interlock Certificates runbook in Confluence. Since the affected pre-prod Virtual Services use Interlock pools, should the Interlock certificates be rotated before updating the Virtual Services to reference the renewed wildcard certificate? Just want to confirm whether there’s an additional step I may have missed.
+
+Hi Dmytro, I came across your Rotate Interlock Certificates runbook in Confluence while investigating an SSL verification issue in pre-prod. I recently renewed the *.apps-pre-prod.silacins.com wildcard certificate and updated the Virtual Services that were still referencing the old certificate.
+
+Since these Virtual Services use Interlock pools, I wanted to confirm whether the Interlock certificates also need to be rotated before updating the NSX-ALB Virtual Services, or if these are separate processes. Just checking if there’s an additional step I may have missed.
+
+
 
 
 
