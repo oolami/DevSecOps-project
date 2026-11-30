@@ -1,1 +1,9 @@
+Ryan, I came across the Rotate Interlock Certificates runbook in Confluence. Since the affected pre-prod Virtual Services use Interlock pools, should the Interlock certificates be rotated before updating the Virtual Services to reference the renewed wildcard certificate? Just want to confirm whether there’s an additional step I may have missed.
+
+
+
+
+
+
+
 I’m wondering if this could be related to the certificate changes I made earlier today. I renewed the *.apps-pre-prod.silacins.com wildcard certificate and updated the other Virtual Services that were still referencing the old certificate to use the newly deployed one. Could the SSL verification issue be related to those updates?
