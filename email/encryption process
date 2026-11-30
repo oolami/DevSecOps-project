@@ -1,1 +1,7 @@
-That makes sense. Since we’re already planning to replace the RHEL 8 agents, we can include the .NET 10 SDK as part of the new agent setup. Do we have an estimated timeline for the new agents, considering Raul’s PR is currently blocked?
+Hi Dawn and Jenny, I’m following up on RITM0528406 regarding the DRS replication subnet for MO Provider+. Has the implementation been completed?
+
+Also, following our TN Provider+ discussion last week, we identified that DRS coverage is required for both shared services and dedicated workloads.
+
+Could you please confirm which VPC was provisioned for the MO Provider+ DRS setup and whether it is intended to support the shared servers or the MO dedicated servers?
+
+We would like to confirm this before proceeding with the remaining DRS configurations. Thanks!
