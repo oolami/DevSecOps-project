@@ -1,3 +1,1 @@
-Hi Holly, I reached out to Dawn Wolff regarding the MO Provider+ DRS subnet implementation and whether the VPC was provisioned for shared services or dedicated servers. She’s following up on RITM0528406 and will get back to me.
-
-She also asked who was involved in last week’s TN Provider+ discussion regarding shared and dedicated workloads. Would Upendra be the appropriate point of contact for her to follow up with?
+Hey Ryan, I’m reviewing PR #723 for WHC-3705 and noticed that the database name is hardcoded to VertaforeAgentDB_PRE_PROD for the Dev environment. Is this the expected database configuration? Just wanted to confirm before approving the PR.
