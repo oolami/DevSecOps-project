@@ -1,1 +1,8 @@
+Could you update the database configuration to use an environment variable instead of hardcoding VertaforeAgentDB_PRE_PROD? This will make the configuration easier to maintain across environments.
+
+
+
+
+
+
 Hey Ryan, I’m reviewing PR #723 for WHC-3705 and noticed that the database name is hardcoded to VertaforeAgentDB_PRE_PROD for the Dev environment. Is this the expected database configuration? Just wanted to confirm before approving the PR.
