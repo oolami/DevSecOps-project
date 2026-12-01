@@ -1,4 +1,9 @@
 
+The VERTAFORE_AGENT_DB_NAME environment parameter has been added to the Dev Wholeshestack template and the Pre-Prod and Prod ARC-Hub-Business configurations in TeamCity.
+
+
+
+
 VertaforeAgentDB_PRE_PROD
 
 
