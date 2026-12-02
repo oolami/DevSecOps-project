@@ -1,15 +1,27 @@
+I am requesting assistance regarding the pending Form I-130 petition that I filed for my mother.
 
-The VERTAFORE_AGENT_DB_NAME environment parameter has been added to the Dev Wholeshestack template and the Pre-Prod and Prod ARC-Hub-Business configurations in TeamCity.
+USCIS received the petition on June 13, 2025, and the case has remained pending without substantive movement since the receipt notice was issued.
 
+I respectfully request Senator Alsobrooks’s office to inquire with USCIS regarding the current status of the petition, whether the case is awaiting review or adjudication, whether there are any outstanding issues or additional documents required from me, and whether USCIS can provide any substantive information regarding the continued delay.
 
+I also filed separate Form I-130 petitions for my daughter and father at approximately the same time. Senator Alsobrooks’s office already has an active congressional inquiry regarding my daughter’s petition, and I am submitting a separate Privacy Release Form for my father’s petition as instructed by your office.
 
-
-VertaforeAgentDB_PRE_PROD
-
-
-
-
+USCIS Receipt Number: [MOTHER’S IOE NUMBER]
 
 
 
-I’m wondering if this could be related to the certificate changes I made earlier today. I renewed the *.apps-pre-prod.silacins.com wildcard certificate and updated the other Virtual Services that were still referencing the old certificate to use the newly deployed one. Could the SSL verification issue be related to those updates?
+
+
+
+
+I am requesting assistance regarding the pending Form I-130 petition that I filed for my father.
+
+USCIS received the petition on June 13, 2025, and the case has remained pending without substantive movement since the receipt notice was issued.
+
+I respectfully request Senator Alsobrooks’s office to inquire with USCIS regarding the current status of the petition, whether the case is awaiting review or adjudication, whether there are any outstanding issues or additional documents required from me, and whether USCIS can provide any substantive information regarding the continued delay.
+
+I also filed separate Form I-130 petitions for my daughter and mother at approximately the same time. Senator Alsobrooks’s office already has an active congressional inquiry regarding my daughter’s petition, and I am submitting a separate Privacy Release Form for my mother’s petition as instructed by your office.
+
+USCIS Receipt Number: [FATHER’S IOE NUMBER]
+
+
