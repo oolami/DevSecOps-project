@@ -1,3 +1,1 @@
-The Form I-130 was received by USCIS on June 13, 2025, and a receipt notice was issued. The most recent USCIS action was a response to my humanitarian expedite request advising that the case could not be referred for expedited processing. The underlying I-130 petition remains pending with no substantive adjudication or further case action.
-
-USCIS received the Form I-130 on June 13, 2025, and issued a receipt notice. No further substantive action or update has been received since then, and the petition remains pending.
+Added the VERTAFORE_AGENT_DB_NAME environment parameter to the Dev Wholeshestack template and the Pre-Prod and Prod ARC-Hub-Business configurations in TeamCity. Successfully validated in Dev by Juan. PR #723 reviewed, approved, and merged.
