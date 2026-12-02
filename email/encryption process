@@ -1,10 +1,10 @@
-Hi Alex, just following up on this ticket. Is there any further action required from DevOps, or are we good to close this?
+curl -Iv --connect-timeout 10 https://sentry.silacins.com
 
 
-Working on migrating database authentication to Kerberos for apas-external-api and apas-internal-api.
-Continuing testing of the CI/CD dashboard reservation notifications to route alerts to the respective collaboration channels.
-Following up with Alex on the APAS Docker configuration ticket to confirm whether any further DevOps action is required.
-Reviewing the upcoming application client secret renewals for Mirantis Secure Registry and Expedient AI CTRL.
+curl -v --connect-timeout 10 https://sentry.silacins.com/api/0/
 
 
-
+openssl s_client \
+  -connect sentry.silacins.com:443 \
+  -servername sentry.silacins.com \
+  </dev/null
