@@ -1,3 +1,14 @@
+The recent changes were specific to ARC-Hub-Business and did not modify the existing Agent Rewards parameters. However, I’ll check the STE deployment and environment configuration to see if there is any correlation.
+
+
+
+
+
+
+
+
+
+
 ssh dkrb01-corp-xmi.silacins.com
 
 nslookup sentry.silacins.com
