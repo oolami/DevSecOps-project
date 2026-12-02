@@ -1,10 +1,7 @@
-curl -Iv --connect-timeout 10 https://sentry.silacins.com
+ssh dkrb01-corp-xmi.silacins.com
 
+nslookup sentry.silacins.com
 
-curl -v --connect-timeout 10 https://sentry.silacins.com/api/0/
+curl -Iv --connect-timeout 10 --max-time 30 https://sentry.silacins.com
 
-
-openssl s_client \
-  -connect sentry.silacins.com:443 \
-  -servername sentry.silacins.com \
-  </dev/null
+curl -v --connect-timeout 10 --max-time 30 https://sentry.silacins.com/api/0/
