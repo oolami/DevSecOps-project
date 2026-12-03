@@ -1,1 +1,6 @@
+Hi Holly, I followed up with Caleb regarding the MO Provider+ DRS setup. He confirmed that the replication subnet has been created, but VPC peering is still in progress. He has a call today to finalize the peering configuration. I’ll follow up once it’s completed so we can proceed with the remaining DRS configurations.
+
+
+
+
 Confirmed with Alex that no further action is required at this time. Closing the ticket with his approval.
