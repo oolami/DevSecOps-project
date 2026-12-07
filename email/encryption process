@@ -1,1 +1,8 @@
-Hi Sergey, I noticed that the db-management repository doesn’t currently have a dedicated AgentRewardsAPI Pre-Prod restore script. I’ll work with Justin separately to determine whether we can reuse the existing script or if a new one is needed. In the meantime, I’ll proceed with validation and hand over the STE restore workflow for testing while the Pre-Prod work is ongoing.
+Thanks for testing, Sergey. I’ve identified the authorization issue with Prod to Base and a potential issue with the credential handling in the Base to Env PowerShell script. I’ll coordinate with Justin and the DBA team to address these. Please hold off on further restore attempts for now.
+
+
+Hi Justin, I’ve configured the AgentRewardsAPI DB restore workflow in TeamCity, but we’re encountering an error in restoreLatestBaseToEnv-AgentRewardsApi.ps1 at line 238 during Import-Clixml.
+
+It looks like $PSCredentialFile is referenced but isn’t defined in the script’s parameter declaration. Could you take a look?
+
+Also, the Remove from AAG step reported success for AgentRewardsApi_Integration, but the Add to AAG step was skipped due to the restore failure. We need to verify and recover its AAG membership before retesting.
