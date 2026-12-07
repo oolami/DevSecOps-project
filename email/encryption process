@@ -4,3 +4,16 @@
 -sourceBackupFile 'R:\Backup\AgentRewardsApi_Prod.bak' `
 -skipRestore %SkipRestore% `
 -skipObfuscate %SkipObfuscate%
+
+
+
+
+
+
+
+
+
+
+./restoreLatestBaseToEnv-AgentRewardsApi.ps1 `
+-destEnv '%env%' `
+-dbBackupFile '%dbBackupFile%'
