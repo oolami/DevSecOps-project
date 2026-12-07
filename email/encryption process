@@ -1,1 +1,1 @@
-Get-ChildItem -Path $Path -File -Filter "AgentRewardsApi_BASE*.bak" | Where-Object { $_.LastWriteTime -lt $DateToDelete } | Remove-Item -Force -Verbose -WhatIf
+All three RHEL 8 build agents have been re-enabled, and the RHEL 9 agents have been taken out of rotation. Please rerun the failed Portal builds and confirm if the Cypress tests are passing.
