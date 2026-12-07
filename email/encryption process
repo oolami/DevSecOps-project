@@ -1,1 +1,1 @@
-Prod to Base is restricted to authorized DevOps personnel since it involves production data. A scheduled trigger will be configured to automate the restore and backup of the scrubbed BASE database, so you shouldn’t need direct access to that build. You’ll only need to run Restore Base to Env whenever a database refresh is needed.
+Get-ChildItem -Path $Path -File -Filter "AgentRewardsApi_BASE*.bak" | Where-Object { $_.LastWriteTime -lt $DateToDelete } | Remove-Item -Force -Verbose -WhatIf
