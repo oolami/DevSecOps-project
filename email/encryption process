@@ -1,1 +1,7 @@
-All three RHEL 8 build agents have been re-enabled, and the RHEL 9 agents have been taken out of rotation. Please rerun the failed Portal builds and confirm if the Cypress tests are passing.
+Hi Justin, I’m currently configuring the AgentRewardsAPI database restore workflow in TeamCity. Restore Prod to Base and Backup Base have both been tested successfully.
+
+However, Restore Base to Env is failing at line 238 of restoreLatestBaseToEnv-AgentRewardsApi.ps1 when attempting to import the credentials file.
+
+I compared the script with the existing RequirementsAPI implementation and noticed that RequirementsAPI doesn’t have the credential initialization block. Is this block required for AgentRewardsAPI, or can we leverage the existing authentication mechanism in baseSQLSupport.ps1?
+
+Also, could you confirm whether the existing AgentRewardsAPI scripts can be reused for Pre-Prod or if dedicated scripts are needed?
