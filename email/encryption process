@@ -1,1 +1,6 @@
-Hi Justin, just following up on the ticket I created a while back for the AgentRewards database obfuscation script. Has there been any progress on this? I’m looking to complete the TeamCity restore configuration once the obfuscation and database backup prerequisites are in place.
+
+./restoreLatestProdToBase-AgentRewardsApi.ps1 `
+-destSqlHostname 'sql01obfxmi.silacins.com' `
+-sourceBackupFile 'R:\Backup\AgentRewardsApi_Prod.bak' `
+-skipRestore %SkipRestore% `
+-skipObfuscate %SkipObfuscate%
