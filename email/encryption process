@@ -1,3 +1,21 @@
+AgentRewardsApi_%env%.trn
+
+RESTORE LOG [AgentRewardsApi_%env%]
+
+
+WHERE DB_NAME(drs.database_id) = 'AgentRewardsApi_%env%'
+
+
+
+
+
+
+
+
+
+
+
+
 
 ./restoreLatestProdToBase-AgentRewardsApi.ps1 `
 -destSqlHostname 'sql01obfxmi.silacins.com' `
