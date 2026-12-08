@@ -4,5 +4,5 @@ Hi Chandra, unfortunately, my plus-one had an emergency and will no longer be ab
 
 
 
-AWS does provide this functionality, and I recall encountering it in one of our DR accounts where I was unable to delete certain objects because the retention period had not expired. I can’t recall the specific account at the moment. We would need to verify whether immutability is enabled across our DR accounts and whether it applies to both backup snapshots and DRS recovery points.
+Hi Sergey, let me check the AgentRewards configuration in TeamCity to see how the credentials are managed. If the password is stored as a secure parameter, we may need to coordinate a password reset with SysAdm and update the corresponding TeamCity parameter.
 
