@@ -1,6 +1,12 @@
-Hi Vijay, thanks for the update. I don’t currently have visibility into RITM0609058. Could you please add me to the watch list or provide access to the request so I can track the CEV DR VPC provisioning progress?
+I can reach out to Caleb Buckman to confirm the VPC details for Tennessee within the shared SaaS account so we can proceed with the DR VPC request.
 
 
 
 
-Hi Holly, Platform Enablement identified RITM0609700 as a duplicate of RITM0609058. I’ve requested visibility into the existing ticket so we can track the progress.
+Hi Caleb, we’re working on the DR onboarding for Tennessee Provider+. Could you please confirm which production VPCs Tennessee is utilizing within the shared SaaS account? We need the VPC names, IDs and CIDR blocks to submit the corresponding DR VPC provisioning requests in us-west-2.
+
+
+
+
+
+
