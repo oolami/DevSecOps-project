@@ -1,18 +1,4 @@
-Hi Anish, Platform Gainwell identified my CEV DR VPC request (RITM0609700) as a duplicate of RITM0609058. Could you please confirm if your CEV deployment zone request also includes the provisioning of the DR VPC with production-equivalent sizing?
-
-
-
-
-
-I can reach out to Caleb Buckman to confirm the VPC details for Tennessee within the shared SaaS account so we can proceed with the DR VPC request.
-
-
-
-
-Hi Caleb, we’re working on the DR onboarding for Tennessee Provider+. Could you please confirm which production VPCs Tennessee is utilizing within the shared SaaS account? We need the VPC names, IDs and CIDR blocks to submit the corresponding DR VPC provisioning requests in us-west-2.
-
-
-
+Hi Chandra, unfortunately, my plus-one had an emergency and will no longer be able to make the trip. I will still be attending as planned. I apologize for the short notice and any inconvenience this may cause. Thank you!
 
 
 
