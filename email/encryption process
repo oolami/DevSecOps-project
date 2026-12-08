@@ -1,24 +1,6 @@
-Hi Holly, the request to provision the CEV DR VPC in us-west-2 has been submitted – RITM0609700.
+Hi Vijay, thanks for the update. I don’t currently have visibility into RITM0609058. Could you please add me to the watch list or provide access to the request so I can track the CEV DR VPC provisioning progress?
 
 
 
 
-
-Request to provision CEV VPC in the shared SaaS DR account – US West 2
-
-As part of the CEV DR onboarding initiative, please provision a dedicated CEV VPC in the shared SaaS DR account (us-west-2), with sizing equivalent to the existing CEV production VPC.
-
-Production details:
-
-* AWS Account: Shared SaaS Production
-* VPC Name: pfe-pg-prd-us1-cm-vpc-cev
-* VPC ID: vpc-045677fac68e7f8a5
-
-Requirements:
-
-* Provision a dedicated CEV VPC within the shared SaaS DR account in us-west-2.
-* Ensure VPC and subnet sizing are equivalent to production.
-* Allocate CIDR blocks in accordance with the approved DR IPAM and networking standards.
-* Provide the newly provisioned VPC ID, CIDR blocks and subnet IDs upon completion.
-
-This request is required to support the CEV DR onboarding initiative.
+Hi Holly, Platform Enablement identified RITM0609700 as a duplicate of RITM0609058. I’ve requested visibility into the existing ticket so we can track the progress.
