@@ -2,3 +2,7 @@ Hi Chandra, unfortunately, my plus-one had an emergency and will no longer be ab
 
 
 
+
+
+AWS does provide this functionality, and I recall encountering it in one of our DR accounts where I was unable to delete certain objects because the retention period had not expired. I can’t recall the specific account at the moment. We would need to verify whether immutability is enabled across our DR accounts and whether it applies to both backup snapshots and DRS recovery points.
+
