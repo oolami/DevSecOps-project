@@ -1,5 +1,18 @@
-Yes, please. That would be helpful, thank you!
+Request to provision CEV VPC in the shared SaaS DR account – US West 2
 
-Also, Sergey confirmed that the STE team would benefit from a Pre-Prod restore option. Could you also confirm whether we can reuse the existing AgentRewardsAPI restore script for Pre-Prod or if a dedicated script is needed?
+As part of the CEV DR onboarding initiative, please provision a dedicated CEV VPC in the shared SaaS DR account (us-west-2), with sizing equivalent to the existing CEV production VPC.
 
-Once the script changes are in place, I’ll complete the TeamCity configuration and end-to-end validation.
+Production details:
+
+* AWS Account: Shared SaaS Production
+* VPC Name: pfe-pg-prd-us1-cm-vpc-cev
+* VPC ID: vpc-045677fac68e7f8a5
+
+Requirements:
+
+* Provision a dedicated CEV VPC within the shared SaaS DR account in us-west-2.
+* Ensure VPC and subnet sizing are equivalent to production.
+* Allocate CIDR blocks in accordance with the approved DR IPAM and networking standards.
+* Provide the newly provisioned VPC ID, CIDR blocks and subnet IDs upon completion.
+
+This request is required to support the CEV DR onboarding initiative.
