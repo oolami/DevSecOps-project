@@ -1,3 +1,9 @@
+No, VPC peering isn’t specifically required for DRS. Some of our existing accounts use VPC peering for cross-region connectivity, but Cloud WAN can also provide that connectivity. We should confirm with the Platform team whether there are any architectural or network isolation requirements that would necessitate a separate VPC peering connection for CEV.
+
+
+
+
+
 Hi Chandra, unfortunately, my plus-one had an emergency and will no longer be able to make the trip. I will still be attending as planned. I apologize for the short notice and any inconvenience this may cause. Thank you!
 
 
