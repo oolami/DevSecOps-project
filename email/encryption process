@@ -1,14 +1,9 @@
-No, VPC peering isn’t specifically required for DRS. Some of our existing accounts use VPC peering for cross-region connectivity, but Cloud WAN can also provide that connectivity. We should confirm with the Platform team whether there are any architectural or network isolation requirements that would necessitate a separate VPC peering connection for CEV.
+Hi Chandra,
 
+Delta confirmed that the ticket was booked as a non-refundable fare and that they could only issue an eCredit rather than a refund to the original payment method.
 
+Would it be possible to explore whether the eCredit can be reclaimed or transferred to SILAC through the company’s corporate travel arrangement?
 
+I’m happy to assist with any additional information needed to facilitate this.
 
-
-Hi Chandra, unfortunately, my plus-one had an emergency and will no longer be able to make the trip. I will still be attending as planned. I apologize for the short notice and any inconvenience this may cause. Thank you!
-
-
-
-
-
-Hi Sergey, let me check the AgentRewards configuration in TeamCity to see how the credentials are managed. If the password is stored as a secure parameter, we may need to coordinate a password reset with SysAdm and update the corresponding TeamCity parameter.
-
+Thank you!
