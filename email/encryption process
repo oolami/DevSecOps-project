@@ -14,4 +14,4 @@ Thank you!
 
 
 
-Thanks, Justin! I’ve approved the PR. Please let me know once it’s merged so I can complete the end-to-end validation in TeamCity and hand it back to Sergey for testing.
+Hi Easton, I was able to successfully log in to Google Cloud and navigate to Security > Fraud Defense. However, I’m unable to see the SILAC organization or any of the projects Dennis created. Could you please check my IAM permissions and grant the appropriate project access?
