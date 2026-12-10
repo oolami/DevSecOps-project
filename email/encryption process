@@ -1,13 +1,6 @@
-Hi Chandra,
+Hi Sergey, the AgentRewardsAPI database restore workflow has been configured in TeamCity, and Justin’s fix has been merged. Restore Prod to Base and Backup Base have been tested successfully.
 
-Delta confirmed that the ticket was booked as a non-refundable fare and that they could only issue an eCredit rather than a refund to the original payment method.
-
-Would it be possible to explore whether the eCredit can be reclaimed or transferred to SILAC through the company’s corporate travel arrangement?
-
-I’m happy to assist with any additional information needed to facilitate this.
-
-Thank you!
-
+Restore Base to Env now executes through all four steps, but I noticed an issue with the AAG synchronization during the latest test. Could you coordinate with Justin and the DBA team to investigate this as part of the validation?
 
 
 
