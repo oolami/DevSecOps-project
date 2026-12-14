@@ -1,10 +1,1 @@
-Hi Sergey, the AgentRewardsAPI database restore workflow has been configured in TeamCity, and Justin’s fix has been merged. Restore Prod to Base and Backup Base have been tested successfully.
-
-Restore Base to Env now executes through all four steps, but I noticed an issue with the AAG synchronization during the latest test. Could you coordinate with Justin and the DBA team to investigate this as part of the validation?
-
-
-
-
-
-
-Hi Easton, Dennis suggested we work with you to get the appropriate project access. I’m able to navigate to Security > Fraud Defense, but I don’t see any of the SILAC projects. Could you please look into this?
+DigiCert-G5-TLS-RSA4096-SHA384-2021-CA1
