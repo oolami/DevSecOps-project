@@ -1,9 +1,1 @@
-Reissued the secure.silacins.com SSL certificate through DigiCert and imported the required DigiCert G5 intermediate CA into NSX-ALB. Resolved the missing issuer certificate warning and updated the associated Virtual Service with the renewed certificate. Certificate renewal completed successfully.
-
-
-
-
-DigiCert-G5-TLS-RSA4096-SHA384-2021-CA1
-
-
-certutil -dump "DigiCertCA.crt"
+Thank you both! I started feeling a little off yesterday, but woke up this morning with a sore throat and other symptoms. Dennis, I hope you feel better soon too!
