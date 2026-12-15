@@ -1,1 +1,69 @@
-Thank you both! I started feeling a little off yesterday, but woke up this morning with a sore throat and other symptoms. Dennis, I hope you feel better soon too!
+MO Provider+ – Create VPC Endpoints for AWS DRS Cross-Region Replication
+
+
+
+As part of the AWS Elastic Disaster Recovery (DRS) onboarding for MO Provider+, please create or validate the following VPC endpoints in the destination DR VPC supporting the newly created DRS replication subnet.
+
+Required VPC endpoints:
+
+1. Amazon S3 – Gateway Endpoint
+    * Service name: com.amazonaws.<DR-region>.s3
+    * Associate with the DRS replication subnet route table.
+2. Amazon EC2 – Interface Endpoint
+    * Service name: com.amazonaws.<DR-region>.ec2
+    * Enable private DNS.
+    * Allow HTTPS traffic over TCP port 443 from the required staging resources.
+3. AWS DRS – Interface Endpoint
+    * Service name: com.amazonaws.<DR-region>.drs
+    * Enable private DNS.
+    * Allow HTTPS traffic over TCP port 443 from the required source and staging resources.
+
+Please ensure the appropriate endpoint policies, security groups, routing and DNS configurations are in place to support DRS replication connectivity.
+
+Upon completion, please provide the VPC ID, subnet ID and endpoint IDs for documentation and validation.
+
+Related request: RITM0528406 – DRS replication subnet creation for MO Provider+.
+
+Reference document: DRS-IAM-ENDPOINT-SETUP-CROSS-REGION.
+
+
+
+
+
+
+
+
+
+These VPC endpoints are required to support private AWS DRS service connectivity as part of the MO Provider+ cross-region disaster recovery implementation. This configuration will support replication agent onboarding, staging infrastructure operations and ongoing replication management.
+
+
+
+
+
+Acceptance criteria
+All three required endpoints are available and operational.
+S3 gateway endpoint is associated with the appropriate route table.
+Interface endpoint security groups allow the required TCP 443 traffic.
+Private DNS and endpoint connectivity are validated, including source-region access where required.
+Endpoint IDs and configuration details are provided to DR Engineering.
+
+
+
+
+
+Where this falls in the onboarding process
+DRS replication subnet creation
+Completed per Caleb
+Cross-region network connectivity
+Peering completion pending confirmation
+Create three VPC endpoints
+Current ServiceNow request
+Configure and validate IAM roles and KMS permissions
+Initialize DRS and configure replication settings
+Validate TCP 443 and TCP 1500 connectivity
+Install DRS replication agents
+Validate replication health
+Configure recovery launch settings
+Perform DR recovery testing
+
+
