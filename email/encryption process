@@ -1,3 +1,87 @@
+As part of the AWS Elastic Disaster Recovery (DRS) onboarding for MO Provider+, please create or validate the following IAM roles, policies and instance profiles to support cross-region replication to us-west-2.
+
+1. DRS Agent Installation IAM Role
+
+* Configure an approved IAM role or temporary credentials for replication agent installation.
+* AWS-managed policy: AWSElasticDisasterRecoveryAgentInstallationPolicy.
+* If using an EC2 instance profile for automated agent installation, configure the following trust relationship:
+    * Effect: Allow
+    * Service principal: ec2.amazonaws.com
+    * Action: sts:AssumeRole
+
+2. DRS Service-Linked Role
+
+* Role name: AWSServiceRoleForElasticDisasterRecovery
+* AWS-managed policy: AWSElasticDisasterRecoveryServiceRolePolicy
+* Trust relationship:
+    * Effect: Allow
+    * Service principal: drs.amazonaws.com
+    * Action: sts:AssumeRole
+
+Validate that this role exists or is automatically created during DRS initialization.
+
+3. DRS Replication Server IAM Role
+
+* Role name: AWSElasticDisasterRecoveryReplicationServerRole
+* AWS-managed policy: AWSElasticDisasterRecoveryReplicationServerPolicy
+* Trust relationship:
+    * Effect: Allow
+    * Service principal: ec2.amazonaws.com
+    * Action: sts:AssumeRole
+
+Ensure the corresponding EC2 instance profile exists for the DRS staging replication servers.
+
+4. Recovery Instance Profile
+
+Validate the appropriate IAM instance profiles and application permissions required for recovered EC2 instances during DR exercises and failover.
+
+5. KMS Key Permissions (if using customer-managed keys)
+
+Validate the destination region KMS key policies for DRS staging and recovery EBS volume encryption.
+
+Review the required permissions for the DRS service-linked role and replication server role, including:
+
+* kms:Decrypt
+* kms:GenerateDataKeyWithoutPlaintext
+* kms:ReEncrypt*
+* kms:DescribeKey
+* kms:CreateGrant
+
+Apply only the necessary permissions in accordance with the approved KMS security configuration.
+
+Since MO Provider+ resides within a shared AWS account, please validate existing IAM roles, policies and instance profiles before creating or modifying resources. Also, verify any additional AWS-managed roles required during DRS initialization.
+
+Upon completion, please provide the IAM role ARNs, instance profile details and applicable KMS key ARNs for documentation and validation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 MO Provider+ – Configure IAM Roles and Instance Profiles for AWS DRS Cross-Region Replication
 
 
