@@ -1,3 +1,95 @@
+MO Provider+ – Configure IAM Roles and Instance Profiles for AWS DRS Cross-Region Replication
+
+
+
+
+As part of the AWS Elastic Disaster Recovery (DRS) onboarding for MO Provider+, please create or validate the required IAM roles, policies and instance profiles to support cross-region replication to us-west-2.
+
+1. DRS Agent Installation IAM Role
+
+* Configure an approved IAM role or temporary credentials for DRS replication agent installation.
+* Attach the AWS-managed policy: AWSElasticDisasterRecoveryAgentInstallationPolicy.
+* If using an EC2 instance profile for agent installation, ensure the appropriate EC2 trust relationship (ec2.amazonaws.com) is configured.
+
+2. DRS Service-Linked Role
+
+* Role: AWSServiceRoleForElasticDisasterRecovery
+* Managed policy: AWSElasticDisasterRecoveryServiceRolePolicy
+* Trusted service: drs.amazonaws.com
+* Verify that the service-linked role exists or is automatically created during DRS initialization.
+
+3. DRS Replication Server IAM Role
+
+* Role: AWSElasticDisasterRecoveryReplicationServerRole
+* Managed policy: AWSElasticDisasterRecoveryReplicationServerPolicy
+* Trusted service: ec2.amazonaws.com
+* Ensure the corresponding instance profile exists and is available for the DRS staging replication servers.
+
+4. Recovery Instance Profile
+
+* Validate the IAM instance profile requirements for recovered EC2 instances during DR exercises and failover.
+
+5. KMS Key Permissions (if applicable)
+
+* Validate customer-managed KMS key permissions in the destination region to support DRS staging and recovery EBS volume encryption.
+* Ensure the required DRS roles have appropriate access to the designated KMS keys.
+
+Please validate existing IAM roles, policies and instance profiles before creating new resources, as MO Provider+ resides within a shared AWS account.
+
+Upon completion, please provide the configured IAM role ARNs, instance profile details and applicable KMS key ARNs for documentation and validation.
+
+Reference document: DRS-IAM-ENDPOINT-SETUP-CROSS-REGION (pages 1–6).
+
+
+
+
+The required IAM roles, policies and instance profiles are necessary to support AWS DRS agent installation, replication server operations, EBS encryption and recovery instance launches as part of the MO Provider+ disaster recovery implementation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 MO Provider+ – Create VPC Endpoints for AWS DRS Cross-Region Replication
 
 
