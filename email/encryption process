@@ -1,21 +1,80 @@
-Please provision the DR deployment landing zone for [Platform/Customer Name] in AWS account [Account ID], [DR Region], using the approved CIDR allocations.
+As part of the AWS Elastic Disaster Recovery (DRS) onboarding for [Customer Name], please initialize AWS DRS and configure the required replication settings in the destination DR environment.
 
-Include the following configurations, where applicable:
+DR environment details:
 
-* DR VPC and required subnets.
-* DRS staging and recovery subnets.
-* Route tables and required security configurations.
-* Production-to-DR connectivity using VPC peering, AWS Cloud WAN or the approved connectivity method.
-* Required routing, firewall rules and DNS configurations.
+* AWS Account ID: [Account ID]
+* DR Region: [Region]
+* DR VPC ID: [VPC ID]
+* DRS Replication Subnet ID: [Subnet ID]
+* DRS Replication CIDR: [CIDR]
 
-Please provide the provisioned VPC ID, subnet IDs, CIDR blocks and connectivity details upon completion.
+Please complete the following:
+
+* Initialize AWS DRS in the destination account and region, if not already initialized.
+* Configure the DRS replication settings template using the previously provisioned replication subnet.
+* Configure the approved KMS encryption key for replicated EBS volumes.
+* Configure the replication server security groups.
+* Allow TCP port 1500 from the approved production source servers to the DRS replication servers.
+* Ensure required outbound HTTPS connectivity over TCP port 443.
+* Configure private IP-based replication where applicable.
+* Configure replication server instance type, staging disk settings and snapshot retention according to approved PG standards.
+
+Upon completion, please provide the configured replication settings, security group IDs and KMS encryption details for documentation and validation.
+
+Related network request: [Insert Ticket ID]
 
 
 
 
 
-2.2 – Provision DR VPC, Subnets and Network Connectivity
-Request form URL: Platform Enablement Support Request
-Suggested short description:
-Provision DR deployment landing zone – [Customer Name] – [DR Region]
-Request description (copy and customize):
+
+
+
+
+
+As part of the AWS Elastic Disaster Recovery (DRS) onboarding for [Customer Name], please create or validate the required IAM roles, policies, trust relationships and instance profiles to support DRS replication and recovery.
+
+Environment details:
+
+* Production Account ID: [Account ID]
+* Production Region: [Region]
+* DR Account ID: [Account ID]
+* DR Region: [Region]
+
+1. DRS Agent Installation IAM Role
+
+* Configure an approved IAM role or temporary credentials for replication agent installation.
+* AWS-managed policy: AWSElasticDisasterRecoveryAgentInstallationPolicy.
+* Ensure the installation credentials have the required permissions in the destination DR account.
+* Where EC2 instance profiles are used for agent installation, configure the appropriate source-side permissions and trust relationship:
+    * Effect: Allow
+    * Service principal: ec2.amazonaws.com
+    * Action: sts:AssumeRole
+
+2. DRS Service-Linked Role (DR)
+
+* Role name: AWSServiceRoleForElasticDisasterRecovery
+* AWS-managed policy: AWSElasticDisasterRecoveryServiceRolePolicy
+* Service principal: drs.amazonaws.com
+* Action: sts:AssumeRole
+* Validate that the service-linked role exists or is created through the supported DRS initialization process.
+
+3. DRS Replication Server Role (DR)
+
+* Role name: AWSElasticDisasterRecoveryReplicationServerRole
+* AWS-managed policy: AWSElasticDisasterRecoveryReplicationServerPolicy
+* Trust relationship:
+    * Effect: Allow
+    * Service principal: ec2.amazonaws.com
+    * Action: sts:AssumeRole
+* Ensure the corresponding EC2 instance profile exists for the DRS staging replication servers.
+
+4. Additional DRS IAM Requirements
+
+* Validate the remaining AWS-required DRS agent, conversion and recovery roles.
+* Configure the required cross-account permissions, where applicable.
+* Validate required KMS permissions for DRS encryption and recovery.
+* Ensure existing production instance profile permissions are preserved.
+* Confirm all required IAM roles and instance profiles are available in their respective accounts.
+
+Upon completion, please provide the IAM role names, ARNs, attached policies and instance profile details for documentation and validation.
