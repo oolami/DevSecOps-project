@@ -1,3 +1,20 @@
+Hi Team, here’s the working draft of the PG DR Onboarding Runbook, including the ServiceNow request links, screenshots, reference tickets and reusable request descriptions.
+
+I’ll continue updating the document as we progress with the remaining onboarding activities.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 3.2
 As part of the AWS Elastic Disaster Recovery (DRS) onboarding for [Customer Name], please create or validate the following VPC endpoints in the destination DR VPC supporting the DRS replication subnet.
 
