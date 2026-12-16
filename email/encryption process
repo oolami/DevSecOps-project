@@ -1,3 +1,64 @@
+3.2
+As part of the AWS Elastic Disaster Recovery (DRS) onboarding for [Customer Name], please create or validate the following VPC endpoints in the destination DR VPC supporting the DRS replication subnet.
+
+DR environment details:
+
+* AWS Account ID: [Account ID]
+* DR Region: [Region]
+* DR VPC ID: [VPC ID]
+* DRS Replication Subnet ID: [Subnet ID]
+* DRS Replication Route Table ID: [Route Table ID]
+
+Required VPC endpoints:
+
+1. Amazon S3 – Gateway Endpoint
+
+* Service name: com.amazonaws.[DR Region].s3
+* Associate with the DRS replication subnet route table.
+* Configure the required S3 endpoint access policies.
+
+2. Amazon EC2 – Interface Endpoint
+
+* Service name: com.amazonaws.[DR Region].ec2
+* Enable private DNS.
+* Allow HTTPS traffic over TCP port 443 from the required staging resources.
+
+3. AWS DRS – Interface Endpoint
+
+* Service name: com.amazonaws.[DR Region].drs
+* Enable private DNS.
+* Allow HTTPS traffic over TCP port 443 from the approved source and staging resources.
+
+Please ensure the appropriate endpoint policies, security groups, routing and DNS configurations are in place to support DRS replication connectivity.
+
+Upon completion, please provide the VPC ID, subnet IDs and endpoint IDs for documentation and validation.
+
+Related request: [Insert DRS replication subnet creation ticket ID]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 As part of the AWS Elastic Disaster Recovery (DRS) onboarding for [Customer Name], please initialize AWS DRS and configure the required replication settings in the destination DR environment.
 
 DR environment details:
