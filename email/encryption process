@@ -1,4 +1,4 @@
-That's what I was trying to do, but the Secure value field is greyed out and doesn't allow me to edit it. Is there another way to update the existing value without enabling UI editing for the Testing project?
+The Secure value field is greyed out for me under Versioned Settings → Tokens. Are you able to edit it on your end, or is there another location where you normally update existing secure values?
 
 
 
