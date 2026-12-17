@@ -1,4 +1,4 @@
-Hey Alex, please hold off on replacing the token for now. I discovered that the newly generated token is already associated with the Pre-Prod Manager password. Sergey confirmed that both accounts were configured with the same password. I've recommended resetting the Viewer account with a unique password so the credentials can be managed independently. I'll send you the updated token once the password has been reset.
+No worries, we can leave it as is for now. Sergey will request another password reset for the Viewer account. Once I receive the unique password, I'll generate a new token and send you the reference.
 
 
 
