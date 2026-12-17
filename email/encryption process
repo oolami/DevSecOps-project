@@ -1,3 +1,31 @@
+$ErrorActionPreference = 'Stop'
+
+
+-AbortOnError -ErrorAction Stop
+
+
+
+$syncResult = Invoke-Sqlcmd -ServerInstance %destSqlHostname% -U %env.SQL_USER% -P %env.SQL_PASS% -Query $query4 -QueryTimeout 0 -Verbose -AbortOnError -ErrorAction Stop
+
+$syncResult | Format-Table -AutoSize
+
+if (-not $syncResult -or
+    @($syncResult | Where-Object {
+        $_.SyncStatus -ne 'PASS'
+    }).Count -gt 0) {
+    throw "AgentRewardsAPI AAG synchronization failed."
+}
+
+
+
+
+
+
+
+
+
+
+
 Hi Sergey, I’ve reviewed the logs. The database restoration completes successfully, but there is an outstanding issue with the secondary SQL Server restore and AAG synchronization. The agent names you reported may be related to the obfuscation process rather than the restore error. I’m following up with Justin to confirm both.
 
 
