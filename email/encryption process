@@ -1,3 +1,11 @@
+Hey Sergey, can you confirm that the new password you provided is for ARMS-PPD-Test-Viewer@silacins.com? When I generated the secure token in TeamCity, it returned a token already associated with the Pre-Prod Manager password.
+
+
+
+
+
+
+
 Sounds good. I'll generate a new secure token using the updated password and send you both the old and new token references.
 
 
