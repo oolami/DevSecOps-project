@@ -1,43 +1,9 @@
-$ErrorActionPreference = 'Stop'
+\\sqlsmbdev\Backups\Dev\DB
+
+AgentRewardsApi_Integration.bak
 
 
--AbortOnError -ErrorAction Stop
+\\sqlsmbdev\Backups\Dev\Logs
 
 
-
-$syncResult = Invoke-Sqlcmd -ServerInstance %destSqlHostname% -U %env.SQL_USER% -P %env.SQL_PASS% -Query $query4 -QueryTimeout 0 -Verbose -AbortOnError -ErrorAction Stop
-
-$syncResult | Format-Table -AutoSize
-
-if (-not $syncResult -or
-    @($syncResult | Where-Object {
-        $_.SyncStatus -ne 'PASS'
-    }).Count -gt 0) {
-    throw "AgentRewardsAPI AAG synchronization failed."
-}
-
-
-
-
-
-
-
-
-
-
-
-Hi Sergey, I’ve reviewed the logs. The database restoration completes successfully, but there is an outstanding issue with the secondary SQL Server restore and AAG synchronization. The agent names you reported may be related to the obfuscation process rather than the restore error. I’m following up with Justin to confirm both.
-
-
-
-
-
-
-
-Hi Justin, following up on the AgentRewardsAPI database restore workflow. The credential issue is resolved, and Restore DB now completes successfully. However, the Add to AAG step is encountering a backup file not found error and a transaction log LSN mismatch during the secondary SQL Server restore.
-
-The build reports success, but the AAG synchronization status returns FAIL.
-
-Also, Sergey reported that the restored agent names contain FN_ and LN_ followed by hashed-looking values. Could you confirm whether this is expected from the obfuscation script and help review the AAG restore issue?
-
-Thanks!
+AgentRewardsApi_Integration.trn
