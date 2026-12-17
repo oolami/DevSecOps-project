@@ -1,14 +1,21 @@
+Please review and align my SQL database access, backup directory permissions, and relevant AD security group memberships with the standard access granted to the DevOps team across applicable environments.
 
-Please review my existing access permissions and AD security group memberships to ensure they align with the standard access granted to other members of the DevOps team.
+I have encountered recurring permission-related blockers while performing database restore configurations and troubleshooting in TeamCity.
 
-I’ve encountered several permission-related blockers while performing my DevOps responsibilities, including access to the following SQL backup directories:
+Most recently, I was unable to access the following directories:
 
-* \\sqlsmbdev\Backups\Dev\DB
-* \\sqlsmbdev\Backups\Dev\Logs
+* \sqlsmbdev\Backups\Dev\DB
+* \sqlsmbdev\Backups\Dev\Logs
 
 Ryan confirmed that DevOps should have both read and write access to these directories.
 
-Please identify any missing security group memberships or role-based permissions and grant the appropriate standard DevOps access to prevent recurring access-related blockers.
+Please identify any missing group memberships and grant the appropriate permissions to all SQL databases and associated directories that DevOps is authorized to access, rather than addressing only the directories listed above.
+
+Thank you.
+
+
+
+
 
 
 
