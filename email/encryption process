@@ -1,39 +1,7 @@
-Please review and align my SQL database access, backup directory permissions, and relevant AD security group memberships with the standard access granted to the DevOps team across applicable environments.
-
-I have encountered recurring permission-related blockers while performing database restore configurations and troubleshooting in TeamCity.
-
-Most recently, I was unable to access the following directories:
-
-* \sqlsmbdev\Backups\Dev\DB
-* \sqlsmbdev\Backups\Dev\Logs
-
-Ryan confirmed that DevOps should have both read and write access to these directories.
-
-Please identify any missing group memberships and grant the appropriate permissions to all SQL databases and associated directories that DevOps is authorized to access, rather than addressing only the directories listed above.
-
-Thank you.
+I'm updating the Agent Rewards Pre-Prod Viewer password and noticed that UI editing is disabled under the Testing project's Versioned Settings. Is this intentional? I located the corresponding token under Versioned Settings → Tokens. Should I update the secure value directly there?
 
 
 
-
-
-
-
-
-
-Request Read Access to SQL Dev Backup Directories
-
-
-Please grant my account read-only access to the following SQL backup directories:
-
-* \sqlsmbdev\Backups\Dev\DB
-* \sqlsmbdev\Backups\Dev\Logs
-
-Access is required to support database restore automation in TeamCity and troubleshoot the ongoing AgentRewardsAPI Always On Availability Group (AAG) synchronization failure.
-
-Currently receiving a permission denied error when attempting to access these directories.
-
-Please align my access with the existing DevOps permissions.
 
 
 
