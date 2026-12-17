@@ -1,3 +1,12 @@
+Hey Alex, I'm working on updating the Agent Rewards Pre-Prod Viewer password in TeamCity. I located the corresponding secure token under Testing → Versioned Settings → Tokens. Ryan mentioned that the Testing project's settings are managed through Kotlin DSL. Should I update the existing secure value directly in TeamCity, or generate a new token and update its reference in the Kotlin DSL through a PR?
+
+
+
+
+
+
+
+
 I'm updating the Agent Rewards Pre-Prod Viewer password and noticed that UI editing is disabled under the Testing project's Versioned Settings. Is this intentional? I located the corresponding token under Versioned Settings → Tokens. Should I update the secure value directly there?
 
 
