@@ -1,23 +1,33 @@
-Does DevOps typically have read access to the SQL backup directories below, or is this restricted to the DBA team?
 
-\sqlsmbdev\Backups\Dev\DB
+Please review my existing access permissions and AD security group memberships to ensure they align with the standard access granted to other members of the DevOps team.
 
-\sqlsmbdev\Backups\Dev\Logs
+I’ve encountered several permission-related blockers while performing my DevOps responsibilities, including access to the following SQL backup directories:
 
-I’m troubleshooting the AgentRewardsAPI AAG synchronization failure and need to verify the backup files, but I’m getting a permission denied error.
+* \\sqlsmbdev\Backups\Dev\DB
+* \\sqlsmbdev\Backups\Dev\Logs
+
+Ryan confirmed that DevOps should have both read and write access to these directories.
+
+Please identify any missing security group memberships or role-based permissions and grant the appropriate standard DevOps access to prevent recurring access-related blockers.
 
 
 
 
 
+Request Read Access to SQL Dev Backup Directories
 
-Hi Justin, following the previous fix, the AgentRewardsAPI Restore Base to Env now successfully restores the database but encounters an issue during the Add to AAG step.
 
-The primary database backup completes successfully, but the secondary replica fails to locate the backup file and restore the transaction log, resulting in a synchronization failure.
+Please grant my account read-only access to the following SQL backup directories:
 
-I’ve reviewed the backup paths and updated the error handling in TeamCity to prevent false-positive build success. However, I don’t have access to the backup directory to validate the files.
+* \sqlsmbdev\Backups\Dev\DB
+* \sqlsmbdev\Backups\Dev\Logs
 
-Could you help confirm the backup paths and whether the secondary SQL Server service account has the required access, or should we involve the DBA team?
+Access is required to support database restore automation in TeamCity and troubleshoot the ongoing AgentRewardsAPI Always On Availability Group (AAG) synchronization failure.
+
+Currently receiving a permission denied error when attempting to access these directories.
+
+Please align my access with the existing DevOps permissions.
+
 
 
 
