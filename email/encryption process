@@ -1,3 +1,9 @@
+Hey Alex, please hold off on replacing the token for now. I discovered that the newly generated token is already associated with the Pre-Prod Manager password. Sergey confirmed that both accounts were configured with the same password. I've recommended resetting the Viewer account with a unique password so the credentials can be managed independently. I'll send you the updated token once the password has been reset.
+
+
+
+
+
 That explains why TeamCity returned the existing token. I'd recommend using a unique password for the Viewer account so both accounts can be managed and rotated independently. We can securely store the new password to prevent it from being lost again.
 
 
