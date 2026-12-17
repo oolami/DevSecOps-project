@@ -1,4 +1,8 @@
-Hey Sergey, can you confirm that the new password you provided is for ARMS-PPD-Test-Viewer@silacins.com? When I generated the secure token in TeamCity, it returned a token already associated with the Pre-Prod Manager password.
+That explains why TeamCity returned the existing token. I'd recommend using a unique password for the Viewer account so both accounts can be managed and rotated independently. We can securely store the new password to prevent it from being lost again.
+
+
+
+Hey Alex, I generated the secure token, but TeamCity returned an existing token associated with the Pre-Prod Manager password. Sergey confirmed that both accounts were intentionally configured with the same password. I've recommended using a unique password for the Viewer account so the credentials can be managed independently. I'll hold off on the token replacement for now.
 
 
 
