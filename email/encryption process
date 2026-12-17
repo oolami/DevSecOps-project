@@ -1,10 +1,10 @@
-Does anyone have access to the SQL backup directories below, or know which team handles access requests?
+Does DevOps typically have read access to the SQL backup directories below, or is this restricted to the DBA team?
 
 \sqlsmbdev\Backups\Dev\DB
 
 \sqlsmbdev\Backups\Dev\Logs
 
-I’m troubleshooting the AgentRewardsAPI database restore workflow and need to verify the backup files as part of investigating the AAG synchronization failure.
+I’m troubleshooting the AgentRewardsAPI AAG synchronization failure and need to verify the backup files, but I’m getting a permission denied error.
 
 
 
