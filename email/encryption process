@@ -1,14 +1,4 @@
-The Secure value field is greyed out for me under Versioned Settings → Tokens. Are you able to edit it on your end, or is there another location where you normally update existing secure values?
-
-
-
-
-
-
-
-
-I'm updating the Agent Rewards Pre-Prod Viewer password and noticed that UI editing is disabled under the Testing project's Versioned Settings. Is this intentional? I located the corresponding token under Versioned Settings → Tokens. Should I update the secure value directly there?
-
+Sounds good. I'll generate a new secure token using the updated password and send you both the old and new token references.
 
 
 
