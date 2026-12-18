@@ -1,1 +1,19 @@
+
+End-to-end external SSL certificate renewal automation is currently blocked by DigiCert’s existing account and payment configuration, which requires manual intervention.
+
+Pending further discussion with the DigiCert account representative regarding enterprise account options and a credit-based billing model to support fully automated certificate issuance and renewal.
+
+Implementation will resume once this dependency is resolved.
+
+
+
+
+
+
+
+
+
+
+
+
 Generated a new secure token in TeamCity using the newly reset, unique password for the Agent Rewards Pre-Prod Viewer account. The token reference has been provided to Alex Morgun for the Kotlin DSL configuration update. DevOps actions completed.
