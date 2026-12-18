@@ -1,3 +1,12 @@
+Update: The AgentRewardsAPI database restore script changes have been reviewed, approved, and merged. The TeamCity workflow now successfully restores the database but encounters a synchronization failure during the Add to AAG step, as the secondary replica is unable to locate the backup file.
+Updated the TeamCity error handling to prevent false-positive build success. Currently awaiting DBA assistance from Justin to validate the backup paths and SQL Server service account permissions before completing end-to-end validation.
+
+
+
+
+
+
+
 
 End-to-end external SSL certificate renewal automation is currently blocked by DigiCert’s existing account and payment configuration, which requires manual intervention.
 
