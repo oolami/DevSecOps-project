@@ -1,35 +1,10 @@
+git add ui/src/components/App.tsx ui/src/components/Dashboard.tsx ui/src/components/Reservations.tsx
+
+
 git status
 
-git add .
-git commit -m "Add environment reservations page and dashboard navigation"
-git push
 
+git commit -m "Add environment reservations page and navigation"
 
 
 git push -u origin <your-branch-name>
-
-
-
-
-
-
-
-
-
-
-
-cd ui
-npm ci
-
-
-
-cd ../api
-npm ci
-
-
-
-Ctrl + Shift + P
-
-
-
-TypeScript: Restart TS Server
