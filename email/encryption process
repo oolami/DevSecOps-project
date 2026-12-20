@@ -1,28 +1,19 @@
-Update: The AgentRewardsAPI database restore script changes have been reviewed, approved, and merged. The TeamCity workflow now successfully restores the database but encounters a synchronization failure during the Add to AAG step, as the secondary replica is unable to locate the backup file.
-Updated the TeamCity error handling to prevent false-positive build success. Currently awaiting DBA assistance from Justin to validate the backup paths and SQL Server service account permissions before completing end-to-end validation.
+<TableCell>
+  {reservation
+    ? formatDateTime(reservation.reservedAtTs)
+    : "-"}
+</TableCell>
 
+<TableCell>
+  {reservation
+    ? formatDuration(reservation.reservedAtTs, now)
+    : "-"}
+</TableCell>
 
-
-
-
-
-
-
-End-to-end external SSL certificate renewal automation is currently blocked by DigiCert’s existing account and payment configuration, which requires manual intervention.
-
-Pending further discussion with the DigiCert account representative regarding enterprise account options and a credit-based billing model to support fully automated certificate issuance and renewal.
-
-Implementation will resume once this dependency is resolved.
-
-
-
-
-
-
-
-
-
-
-
-
-Generated a new secure token in TeamCity using the newly reset, unique password for the Agent Rewards Pre-Prod Viewer account. The token reference has been provided to Alex Morgun for the Kotlin DSL configuration update. DevOps actions completed.
+<TableCell>
+  {reservation
+    ? formatDateTime(
+        reservation.reservedAtTs + 14 * 24 * 60 * 60 * 1000
+      )
+    : "-"}
+</TableCell>
