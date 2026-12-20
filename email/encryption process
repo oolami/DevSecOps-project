@@ -1,3 +1,32 @@
+$env:USE_REMOTE_API="true"
+npm start
+
+
+http://localhost:3000/reservations
+
+
+git status
+git diff
+
+
+
+git add ui/src/components/Reservations.tsx ui/src/components/App.tsx
+git commit -m "WHC-3320 add reservations overview page"
+
+
+git push -u origin WHC-3320-reservations-page
+
+
+
+
+
+
+
+
+
+
+
+
 git add .
 git commit -m "WHC-3320 add reservations overview page"
 git push -u origin WHC-3320-reservations-page
