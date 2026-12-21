@@ -1,3 +1,14 @@
+WHC-3320 now provides a centralized Environment Reservations page showing the reserved status, reserved by, reserved time, duration, and expiration for all environments. Because the “Who” portion is now covered, I propose updating this ticket to focus on capturing a reservation “Reason” when an environment is reserved and displaying that reason with the reservation details.
+
+
+
+
+
+
+
+
+
+
 Implements WHC-3320.
 
 Changes:
