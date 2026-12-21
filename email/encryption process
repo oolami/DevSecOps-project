@@ -1,3 +1,15 @@
+The Environment Reservations item isn’t an environment itself. It’s a read-only summary page that shows the reservation status/details for all environments.
+
+I separated it under Navigation for that reason, rather than putting it in the Environments list. It has its own route so users can open the summary view without treating it as a reservable environment.
+
+I’m open to adjusting the placement if you think there’s a better fit for it in the menu.
+
+
+
+
+
+
+
 WHC-3320 now provides a centralized Environment Reservations page showing the reserved status, reserved by, reserved time, duration, and expiration for all environments. Because the “Who” portion is now covered, I propose updating this ticket to focus on capturing a reservation “Reason” when an environment is reserved and displaying that reason with the reservation details.
 
 
