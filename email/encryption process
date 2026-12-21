@@ -1,3 +1,10 @@
+I’m open to adjusting the placement if you think it would be better to keep the page accessible only through its direct route/URL and remove it from the hamburger navigation.
+
+
+
+
+
+
 The Environment Reservations item isn’t an environment itself. It’s a read-only summary page that shows the reservation status/details for all environments.
 
 I separated it under Navigation for that reason, rather than putting it in the Environments list. It has its own route so users can open the summary view without treating it as a reservable environment.
