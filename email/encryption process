@@ -1,4 +1,13 @@
 
+
+cd ..\ui
+$env:USE_REMOTE_API="true"
+npm start
+
+
+
+
+
 http://localhost:3000/reservations
 
 
