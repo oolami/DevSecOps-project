@@ -1,3 +1,11 @@
+
+http://localhost:3000/reservations
+
+
+
+
+
+
 I’m open to adjusting the placement if you think it would be better to keep the page accessible only through its direct route/URL and remove it from the hamburger navigation.
 
 
