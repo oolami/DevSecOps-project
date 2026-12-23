@@ -1,3 +1,9 @@
+CICD Dashboard update: the NSX-ALB pool has been switched to the updated blue stack, and the Environment Reservations page/navigation changes are now live and available on the dashboard.
+
+
+
+
+
 I did a little digging on the CICD Dashboard deployment and it looks like the blue URL has the latest UI changes, while green is still on the previous version. The main cicd-dashboard.silacins.com URL also appears to be serving the older UI.
 
 Is the main URL routed to whichever blue/green stack is currently active? If so, is there a separate promotion/switch step after deployment to move traffic to the newly deployed stack?
