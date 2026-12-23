@@ -1,3 +1,13 @@
+docker service inspect cicd-dashboard-green_ui --format '{{.Spec.TaskTemplate.ContainerSpec.Image}}'
+
+docker service inspect cicd-dashboard-blue_ui --format '{{.Spec.TaskTemplate.ContainerSpec.Image}}'
+
+
+
+
+
+
+
 
 
 cd ..\ui
